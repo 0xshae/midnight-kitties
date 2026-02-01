@@ -23,16 +23,16 @@
  * damages or losses arising from the use of this software.
  */
 
-import ContractModule from "./managed/kitties/contract/index.cjs";
+import ContractModule from "./managed/kitties/contract/index.js";
 import type {
   Kitty,
   Ledger,
   Gender,
   Offer
-} from "./managed/kitties/contract/index.cjs";
+} from "./managed/kitties/contract/index.js";
 
 export const pureCircuits = ContractModule.pureCircuits;
-export * as Kitties from "./managed/kitties/contract/index.cjs";
+export * as Kitties from "./managed/kitties/contract/index.js";
 
 export * from "./witnesses.js";
 export type { KittiesPrivateState } from "./witnesses.js";

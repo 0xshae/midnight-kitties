@@ -34,7 +34,7 @@ import {
   Contract,
   type Ledger,
   ledger
-} from "../managed/kitties/contract/index.cjs";
+} from "../managed/kitties/contract/index.js";
 import { type KittiesPrivateState, witnesses } from "../witnesses.js";
 import { toHex, fromHex, isHex } from "@midnight-ntwrk/midnight-js-utils";
 import { TextEncoder } from "util";
